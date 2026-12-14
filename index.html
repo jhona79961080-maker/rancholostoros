@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rancho Los Toros · Carnicería en Cochabamba con delivery</title>
+<meta name="description" content="Carnicería en Cochabamba: cortes de res, cerdo y cordero envasados al vacío, y chorizos, hamburguesas y silpancho de la casa. Arma tu pedido y envíalo por WhatsApp.">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<meta name="theme-color" content="#fcfcf9">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rancho Los Toros · Carnicería en Cochabamba">
+<meta property="og:description" content="Cortes envasados al vacío y productos de la casa. Arma tu pedido y envíalo por WhatsApp.">
+<meta property="og:image" content="img/compartir.png">
+<meta property="og:locale" content="es_BO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fuentes/bitter.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fuentes/dmsans.woff" as="font" type="font/woff" crossorigin>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ButcherShop","name":"Rancho Los Toros","image":"img/compartir.png",
+ "telephone":"+591 64628210","address":{"@type":"PostalAddress","addressLocality":"Cochabamba","addressCountry":"BO"},
+ "sameAs":["https://www.facebook.com/share/1A1Gckot6d/","https://www.instagram.com/rancho.lostoros","https://www.tiktok.com/@rancholostoroscbba"],
+ "paymentAccepted":"QR, transferencia, efectivo"}
+</script>
+<style>
+@font-face{font-family:"Bitter";src:url(fuentes/bitter.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fuentes/dmsans.woff) format("woff");font-weight:100 1000;font-display:swap}
+:root{
+  /* colores del logo */
+  --monte:#20260a;  --pasto:#4b5806;  --pasto-2:#3c4705;  --oro:#a97a26;  --oro-claro:#d9b56a;
+  --hoja:#eef0e3;   --papel:#fcfcf9;  --tinta:#1f2116;   --suave:#585c4a;  --linea:#dcdfcf;
+  --serif:"Bitter",Georgia,serif;  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  /* movimiento (curvas de Emil Kowalski) */
+  --ease-out:cubic-bezier(.23,1,.32,1);  --ease-drawer:cubic-bezier(.32,.72,0,1);
+  /* fichas que usa el momento word-highlight */
+  --font-display:var(--serif); --display-weight:700; --display-tracking:-.015em; --t-h2:clamp(28px,4.6vw,52px);
+  --bg:var(--papel); --ink:var(--tinta); --accent:var(--pasto);
+  --nav:64px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:#bcc0a8 var(--papel);accent-color:var(--pasto);scroll-padding-top:calc(var(--nav) + 12px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;caret-color:var(--pasto)}
+::selection{background:var(--oro-claro);color:var(--monte)}
+img{max-width:100%;display:block}
+a{color:var(--pasto);text-underline-offset:.2em;text-decoration-thickness:1.5px}
+h1,h2,h3{font-family:var(--serif);color:var(--monte);margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(36px,8.6vw,64px);line-height:1.04;letter-spacing:-.022em}
+h2{font-weight:750;font-size:clamp(30px,5.2vw,46px);line-height:1.08;letter-spacing:-.016em}
+h3{font-weight:700;font-size:22px;line-height:1.2}
+p{margin:0}
+.envoltura{width:min(1180px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:6px}
+.oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.salto{position:fixed;left:12px;top:-60px;z-index:80;background:var(--monte);color:#fff;padding:12px 16px;border-radius:10px;font-weight:650;text-decoration:none}
+.salto:focus{top:12px}
+
+/* ---------- botones y enlaces: un solo estilo ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:0;
+  font:650 17px/1 var(--sans);text-decoration:none;cursor:pointer;background:var(--pasto);color:#fff;
+  transition:background-color .16s var(--ease-out),transform .16s var(--ease-out),box-shadow .16s var(--ease-out)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--pasto-2);transform:translateY(-1px);box-shadow:0 6px 16px -8px rgba(32,38,10,.55)}.btn:hover:active{transform:scale(.97)}}
+.enlace{color:var(--monte);font-weight:600;text-decoration:underline;text-decoration-color:rgba(32,38,10,.3);transition:text-decoration-color .2s var(--ease-out),color .2s}
+@media (hover:hover){.enlace:hover{text-decoration-color:currentColor;color:var(--pasto)}}
+
+/* ---------- cabecera (sin vidrio ni desenfoque) ---------- */
+.cabecera{position:sticky;top:0;z-index:30;background:var(--papel);border-bottom:1px solid transparent;transition:border-color .2s}
+.cabecera.con-borde{border-bottom-color:var(--linea)}
+.cabecera .envoltura{display:flex;align-items:center;justify-content:space-between;height:var(--nav);gap:12px}
+.cabecera .logo{display:block;padding:4px 0}
+.cabecera .logo img{height:44px;width:auto}
+.cabecera nav{display:flex;align-items:center;gap:26px}
+.cabecera nav a.txt{display:none;color:var(--tinta);text-decoration:none;font-weight:550;font-size:16px;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 6px)/0 1.5px no-repeat;transition:background-size .22s var(--ease-out)}
+@media (hover:hover){.cabecera nav a.txt:hover{background-size:100% 1.5px}}
+.cabecera .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (min-width:900px){.cabecera nav a.txt{display:inline-block}}
+
+/* ---------- portada: sola en la primera pantalla ---------- */
+.portada{min-height:calc(100svh - var(--nav));display:flex;align-items:center;padding:22px 0 30px}
+.portada .envoltura{display:grid;gap:26px;align-items:center}
+.portada h1{max-width:15ch}
+.portada .bajada{font-size:clamp(17px,2vw,20px);color:var(--suave);max-width:38ch;margin-top:16px}
+.portada .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:24px}
+.portada .acciones .btn{flex:1 1 100%}
+.portada .acciones .enlace{font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+@media (min-width:640px){.portada .acciones .btn{flex:0 0 auto}}
+@media (min-width:960px){.portada{padding:40px 0 56px}.portada .envoltura{grid-template-columns:1.08fr .92fr;gap:48px}}
+
+/* paquetes envasados al vacío: la ilustración de la casa */
+.paquetes{position:relative;height:min(300px,78vw);max-width:430px;width:100%;margin-inline:auto}
+.paquete{position:absolute;width:60%;aspect-ratio:1.18;border-radius:24px;margin:0;background:#f2e8e3;overflow:hidden;
+  box-shadow:0 2px 3px rgba(32,38,10,.12),0 22px 40px -18px rgba(32,38,10,.42)}
+.paquete svg.contenido{position:absolute;inset:11% 7% 8% 7%;width:86%;height:81%}
+.paquete::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:2;pointer-events:none;
+  background:linear-gradient(128deg,rgba(255,255,255,.58) 0%,rgba(255,255,255,.1) 28%,rgba(255,255,255,0) 50%,rgba(255,255,255,.2) 72%,rgba(255,255,255,.04) 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),inset 0 0 22px rgba(255,255,255,.32)}
+.paquete::after{content:"";position:absolute;left:0;right:0;top:0;height:13px;z-index:3;pointer-events:none;background:rgba(255,255,255,.55);border-bottom:1px solid rgba(255,255,255,.9)}
+.etiqueta{position:absolute;z-index:4;width:54%;background:#fff;border-radius:3px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(0,0,0,.16),0 6px 12px -6px rgba(0,0,0,.28);font:500 clamp(9px,2.4vw,11px)/1.3 var(--sans);color:var(--suave)}
+.etiqueta .marca{display:block;background:var(--pasto);color:#f4f0dc;padding:4px 9px;font:700 clamp(8px,2.1vw,9.5px)/1.2 var(--sans);letter-spacing:.02em}
+.etiqueta .et{display:block;padding:5px 9px 6px}
+.etiqueta b{display:block;font:750 clamp(13px,3.6vw,17px)/1.1 var(--serif);color:var(--monte);margin-bottom:2px}
+.etiqueta .sub{display:block}
+@media (max-width:639px){.etiqueta .sub{display:none}}
+.etiqueta .lote{display:flex;justify-content:space-between;gap:6px;white-space:nowrap;border-top:1px dashed var(--linea);margin-top:4px;padding-top:3px;font-variant-numeric:tabular-nums}
+.p1 .etiqueta{left:6%;top:16%;width:50%}
+.p2 .etiqueta{right:6%;top:16%}
+.p3 .etiqueta{right:6%;bottom:9%}
+.p1{left:0;top:24px;transform:rotate(-7deg);z-index:1}
+.p2{right:0;top:0;transform:rotate(6deg);z-index:2}
+.p3{left:17%;bottom:0;transform:rotate(-1.5deg);z-index:3}
+@media (min-width:960px){.paquetes{height:470px;max-width:540px}.paquete{width:58%}.p2{top:40px}}
+@media (prefers-reduced-motion:no-preference){
+  .paquete{animation:caer .62s var(--ease-out) backwards}
+  .p1{animation-delay:.08s}.p2{animation-delay:.15s}.p3{animation-delay:.22s}
+  @keyframes caer{from{opacity:0;translate:0 -22px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+}
+
+/* ---------- la frase de la casa (momento word-highlight, de Taste Skill) ---------- */
+.manifiesto{--bg:var(--monte);--ink:#f3eed9;--accent:var(--oro-claro);background:var(--monte);color:var(--ink);min-height:100svh;display:flex;align-items:center;padding:96px 0}
+.manifiesto .mo-wh__text{color:var(--ink);font-family:var(--serif);font-weight:700;font-size:var(--t-h2);line-height:1.18;letter-spacing:-.015em;max-width:24ch;text-wrap:pretty}
+.manifiesto .firma{margin-top:36px;display:flex;align-items:center;gap:14px;color:#c7c9b3;font-size:16px}
+.manifiesto .firma img{width:120px;height:auto}
+
+/* ---------- productos ---------- */
+.productos{padding:88px 0 72px}
+.productos .intro{max-width:640px}
+.productos .intro p{color:var(--suave);margin-top:14px}
+.buscador{position:relative;margin-top:26px;max-width:520px}
+.buscador input{width:100%;height:52px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;padding:0 18px 0 48px;font:16px var(--sans);color:var(--tinta);transition:border-color .16s,box-shadow .16s}
+.buscador input::placeholder{color:#666a56}
+.buscador input:focus{outline:none;border-color:var(--pasto);box-shadow:0 0 0 3px rgba(75,88,6,.16)}
+.buscador svg{position:absolute;left:17px;top:15px;width:22px;height:22px;color:var(--suave)}
+.categorias{position:sticky;top:var(--nav);z-index:20;background:var(--papel);margin-top:16px;padding:10px 0;border-bottom:1px solid var(--linea)}
+.categorias .fila{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.categorias .fila::-webkit-scrollbar{display:none}
+.categorias a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hoja);
+  color:var(--monte);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;transition:background-color .16s var(--ease-out),transform .16s var(--ease-out)}
+.categorias a:active{transform:scale(.97)}
+@media (hover:hover){.categorias a:hover{background:#e3e6d4}}
+.categorias a[aria-current="true"]{background:var(--monte);color:#fff}
+.grupo{padding-top:40px;scroll-margin-top:calc(var(--nav) + 76px)}
+.grupo>header{display:flex;align-items:baseline;gap:12px;margin-bottom:4px}
+.grupo>header span{color:var(--suave);font-size:15px;font-variant-numeric:tabular-nums}
+.grupo>p{color:var(--suave);font-size:16px;max-width:60ch;margin-bottom:6px}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{display:flex;align-items:center;gap:12px;min-height:62px;padding:8px 0;border-bottom:1px solid var(--linea)}
+.lista .nombre{font:600 18px/1.25 var(--serif);color:var(--tinta)}
+.lista .nombre small{display:block;font:500 14px/1.3 var(--sans);color:var(--suave);margin-top:3px}
+.lista .puntos{flex:1;min-width:16px;height:0;border-bottom:2px dotted #c9ccb8;margin-top:6px}
+.agregar{flex:none;min-height:44px;min-width:108px;padding:0 16px;border-radius:999px;border:1.5px solid var(--pasto);background:#fff;color:var(--pasto);
+  font:650 15px/1 var(--sans);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background-color .16s var(--ease-out),transform .16s var(--ease-out)}
+.agregar:active{transform:scale(.97)}
+@media (hover:hover){.agregar:hover{background:var(--hoja)}}
+.cantidad{flex:none;display:inline-flex;align-items:center;border-radius:999px;background:var(--pasto);color:#fff;min-height:44px}
+.cantidad button{width:44px;height:44px;border:0;background:transparent;color:#fff;font:600 22px/1 var(--sans);cursor:pointer;border-radius:999px;transition:background-color .12s,transform .12s var(--ease-out)}
+.cantidad button:active{transform:scale(.9)}
+@media (hover:hover){.cantidad button:hover{background:rgba(255,255,255,.14)}}
+.cantidad output{min-width:64px;text-align:center;font:650 15px/1 var(--sans);font-variant-numeric:tabular-nums}
+.sin-resultados{display:none;padding:28px 0;color:var(--suave)}
+@media (min-width:720px){.lista{columns:2;column-gap:48px}.lista li{break-inside:avoid}}
+@media (min-width:1100px){.lista{columns:3;column-gap:44px}}
+
+/* ---------- cómo pedir y dónde estamos ---------- */
+.pedir{background:var(--hoja);padding:88px 0}
+.pedir .envoltura{display:grid;gap:56px}
+.pasos{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:26px;counter-reset:paso}
+.pasos li{counter-increment:paso;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
+.pasos li::before{content:counter(paso);width:48px;height:48px;border-radius:50%;background:var(--pasto);color:#fff;display:grid;place-items:center;font:800 22px/1 var(--serif)}
+.pasos h3{font-size:20px;margin:2px 0 4px}
+.pasos p{color:var(--suave);font-size:16px;max-width:44ch}
+.lugares{margin-top:28px;border-top:1px solid #cfd3bf}
+.lugar{padding:22px 0;border-bottom:1px solid #cfd3bf}
+.lugar h3{font-size:21px}
+.lugar p{color:var(--suave);margin-top:6px;font-size:16px;max-width:46ch}
+.lugar .enlace{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:16px}
+@media (min-width:960px){.pedir .envoltura{grid-template-columns:1fr 1fr;gap:80px}}
+
+/* ---------- cierre ---------- */
+.cierre{padding:88px 0 calc(120px + env(safe-area-inset-bottom));background:var(--papel)}
+.cierre .envoltura{display:grid;gap:32px}
+.cierre .pregunta{font:750 clamp(30px,5.2vw,46px)/1.08 var(--serif);letter-spacing:-.016em;color:var(--monte);max-width:16ch}
+.cierre .btn{justify-self:start;margin-top:4px}
+.cierre .pie{display:grid;gap:22px;border-top:1px solid var(--linea);padding-top:28px;margin-top:20px}
+.cierre .pie img{width:170px;height:auto}
+.cierre .redes{display:flex;flex-wrap:wrap;gap:6px 26px}
+.cierre .redes a{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+.cierre small{color:var(--suave);font-size:14px}
+@media (min-width:960px){.cierre .pie{grid-template-columns:auto 1fr auto;align-items:center}}
+
+/* ---------- barra y hoja del pedido ---------- */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:var(--monte);color:#fff;box-shadow:0 -8px 24px rgba(0,0,0,.16);translate:0 110%;transition:translate .26s var(--ease-out)}
+.barra:not(.visible){visibility:hidden;transition:translate .2s var(--ease-out),visibility 0s .2s}
+.barra.visible{translate:0 0}
+.barra .envoltura{display:flex;align-items:center;gap:14px;width:min(1180px,100%)}
+.barra .resumen{flex:1;min-width:0;line-height:1.25}
+.barra .resumen b{display:block;font-size:16px}
+.barra .resumen span{font-size:14px;color:#c9ccb6;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra .btn{background:var(--oro-claro);color:var(--monte);min-height:48px;flex:none}
+@media (hover:hover) and (pointer:fine){.barra .btn:hover{background:#e6c784}}
+.velo{position:fixed;inset:0;z-index:50;background:rgba(20,24,6,.5);opacity:0;pointer-events:none;transition:opacity .3s var(--ease-out)}
+.velo.abierto{opacity:1;pointer-events:auto}
+.hoja{position:fixed;z-index:60;left:0;right:0;bottom:0;max-height:92dvh;overflow:auto;background:var(--papel);border-radius:22px 22px 0 0;
+  padding:8px 20px calc(24px + env(safe-area-inset-bottom));translate:0 105%;transition:translate .42s var(--ease-drawer);overscroll-behavior:contain}
+.hoja.abierta{translate:0 0}
+@media (min-width:700px){.hoja{left:50%;width:560px;margin-left:-280px;bottom:24px;border-radius:22px;max-height:calc(100dvh - 48px)}}
+.hoja .asa{width:44px;height:5px;border-radius:9px;background:var(--linea);margin:6px auto 12px}
+.hoja .titulo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hoja .titulo h2{font-size:28px}
+.cerrar{width:44px;height:44px;border-radius:50%;border:0;background:var(--hoja);color:var(--monte);cursor:pointer;display:grid;place-items:center;transition:transform .16s var(--ease-out)}
+.cerrar:active{transform:scale(.94)}
+.cerrar svg{width:20px;height:20px}
+.hoja .lista{columns:1}
+.hoja .lista li{min-height:58px}
+.hoja .lista .nombre{font-size:17px}
+.quitar{border:0;background:none;color:var(--suave);font:500 14px var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:44px;padding:0 2px}
+.campos{display:grid;gap:18px;margin-top:22px}
+.campo label,.campo legend{display:block;font-weight:650;font-size:15px;margin-bottom:8px;color:var(--tinta)}
+.campo input,.campo textarea{width:100%;border:1.5px solid var(--linea);border-radius:12px;background:#fff;padding:13px 14px;font:16px/1.4 var(--sans);color:var(--tinta);transition:border-color .16s,box-shadow .16s}
+.campo input::placeholder,.campo textarea::placeholder{color:#666a56}
+.campo textarea{min-height:84px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--pasto);box-shadow:0 0 0 3px rgba(75,88,6,.16)}
+fieldset.campo{border:0;margin:0;padding:0}
+.opciones{display:flex;flex-wrap:wrap;gap:8px}
+.opciones label{margin:0;font-weight:600;font-size:15px}
+.opciones input{position:absolute;opacity:0;pointer-events:none}
+.opciones span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;cursor:pointer;transition:background-color .16s var(--ease-out),border-color .16s}
+.opciones input:checked+span{background:var(--monte);border-color:var(--monte);color:#fff}
+.opciones input:focus-visible+span{outline:3px solid var(--oro);outline-offset:2px}
+.nota-precio{border-top:1px solid var(--linea);padding-top:14px;font-size:15px;color:var(--suave);margin-top:20px}
+.hoja .enviar{width:100%;margin-top:16px;min-height:56px;font-size:18px}
+.hoja .enviar:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.vacio{padding:18px 0;color:var(--suave)}
+</style>
+</head>
+<body>
+<a class="salto" href="#productos">Ir a los productos</a>
+
+<header class="cabecera" id="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="#inicio" aria-label="Rancho Los Toros, inicio"><img src="img/logo.png" alt="Rancho Los Toros" width="96" height="44"></a>
+    <nav aria-label="Secciones">
+      <a class="txt" href="#productos">Productos</a>
+      <a class="txt" href="#como-pedir">Cómo pedir</a>
+      <a class="txt" href="#donde">Dónde estamos</a>
+      <a class="btn" data-wa="hola" href="https://wa.me/59164628210" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 9.5c.4 2.4 2.2 4.4 4.6 5"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="portada" data-enter>
+    <div class="envoltura">
+      <div>
+        <h1>Carnicería en Cochabamba: cortes envasados al vacío, hasta tu puerta.</h1>
+        <p class="bajada">Res, cerdo y cordero limpios y porcionados en nuestra planta, más chorizos, hamburguesas y silpancho de la casa.</p>
+        <div class="acciones">
+          <a class="btn" href="#productos">Armar mi pedido</a>
+          <a class="enlace" data-wa="hola" href="https://wa.me/59164628210" target="_blank" rel="noopener">o escríbenos al 646 28210</a>
+        </div>
+      </div>
+
+      <div class="paquetes" aria-hidden="true">
+        <figure class="paquete p1">
+          <svg class="contenido" viewBox="0 0 220 160">
+            <defs><linearGradient id="gch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b34a36"/><stop offset="1" stop-color="#7c2a20"/></linearGradient></defs>
+            <g fill="url(#gch)"><rect x="8" y="22" width="66" height="34" rx="17"/><rect x="78" y="22" width="66" height="34" rx="17"/><rect x="148" y="22" width="66" height="34" rx="17"/>
+            <rect x="8" y="64" width="66" height="34" rx="17"/><rect x="78" y="64" width="66" height="34" rx="17"/><rect x="148" y="64" width="66" height="34" rx="17"/>
+            <rect x="8" y="106" width="66" height="34" rx="17"/><rect x="78" y="106" width="66" height="34" rx="17"/><rect x="148" y="106" width="66" height="34" rx="17"/></g>
+            <g fill="#f6d6c8" opacity=".45"><rect x="18" y="28" width="40" height="5" rx="2.5"/><rect x="88" y="28" width="40" height="5" rx="2.5"/><rect x="158" y="28" width="40" height="5" rx="2.5"/>
+            <rect x="18" y="70" width="40" height="5" rx="2.5"/><rect x="88" y="70" width="40" height="5" rx="2.5"/><rect x="158" y="70" width="40" height="5" rx="2.5"/>
+            <rect x="18" y="112" width="40" height="5" rx="2.5"/><rect x="88" y="112" width="40" height="5" rx="2.5"/><rect x="158" y="112" width="40" height="5" rx="2.5"/></g>
+          </svg>
+          <div class="etiqueta"><span class="marca">Rancho Los Toros</span><span class="et"><b>Chorizo argentino</b><span class="sub">Hecho en nuestra planta</span><span class="lote"><span>Lote L261210-02</span><span>1 kg</span></span></span></div>
+        </figure>
+        <figure class="paquete p2">
+          <svg class="contenido" viewBox="0 0 220 160">
+            <defs><radialGradient id="gh" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#9c4434"/><stop offset="1" stop-color="#6a2419"/></radialGradient></defs>
+            <circle cx="62" cy="96" r="52" fill="url(#gh)"/><circle cx="158" cy="96" r="52" fill="url(#gh)"/>
+            <g fill="#e4b6a2" opacity=".55"><circle cx="44" cy="80" r="3"/><circle cx="66" cy="72" r="2.4"/><circle cx="82" cy="94" r="3"/><circle cx="52" cy="112" r="2.6"/><circle cx="76" cy="124" r="2.2"/><circle cx="36" cy="100" r="2"/>
+            <circle cx="140" cy="80" r="3"/><circle cx="164" cy="72" r="2.4"/><circle cx="180" cy="96" r="3"/><circle cx="150" cy="114" r="2.6"/><circle cx="172" cy="126" r="2.2"/><circle cx="132" cy="100" r="2"/></g>
+          </svg>
+          <div class="etiqueta"><span class="marca">Rancho Los Toros</span><span class="et"><b>Hamburguesa clásica</b><span class="sub">Hecha en nuestra planta</span><span class="lote"><span>Lote L261210-01</span><span>1 kg</span></span></span></div>
+        </figure>
+        <figure class="paquete p3">
+          <svg class="contenido" viewBox="0 0 220 160">
+            <defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8392f"/><stop offset=".6" stop-color="#86281f"/><stop offset="1" stop-color="#6d1f18"/></linearGradient></defs>
+            <path d="M14 92C10 52 52 18 112 14c58-4 98 22 96 62-2 44-48 72-104 70C52 144 18 128 14 92Z" fill="url(#gc)"/>
+            <path d="M22 64C40 30 78 16 116 15c50-1 86 19 92 50" fill="none" stroke="#f1e3cf" stroke-width="15" stroke-linecap="round"/>
+            <g fill="none" stroke="#f3d9cd" stroke-linecap="round" opacity=".38" stroke-width="2.2"><path d="M46 96c22-8 40-4 58 6"/><path d="M98 70c18 10 40 12 66 4"/><path d="M64 122c20-6 44-6 70 2"/><path d="M140 104c14-8 30-8 44-2"/><path d="M60 76c8 4 16 4 24 0"/></g>
+          </svg>
+          <div class="etiqueta"><span class="marca">Rancho Los Toros</span><span class="et"><b>Picaña</b><span class="sub">Envasado al vacío</span><span class="lote"><span>Lote L261210-01</span><span>1,2 kg</span></span></span></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifiesto" data-moment="word-highlight" aria-label="Cómo trabajamos">
+    <div class="envoltura">
+      <p class="mo-wh__text">Compramos los cortes según los pedidos del día. En nuestra planta los limpiamos, los porcionamos y los envasamos al vacío con su etiqueta, para que lleguen <strong>frescos y protegidos</strong> a tu cocina.</p>
+      <p class="firma"><img src="img/logo-claro.png" alt="Rancho Los Toros" width="120" height="55"></p>
+    </div>
+  </section>
+
+  <section class="productos" id="productos">
+    <div class="envoltura">
+      <div class="intro">
+        <h2>Cortes y productos de la casa</h2>
+        <p>Agrega lo que necesitas y cuántos kilos. El precio cambia con el mercado: te lo confirmamos por WhatsApp antes de preparar tu pedido.</p>
+      </div>
+      <div class="buscador">
+        <label class="oculto" for="buscar">Buscar un producto</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="buscar" type="search" placeholder="Buscar: picaña, chorizo, costilla…" autocomplete="off" enterkeyhint="search">
+      </div>
+    </div>
+    <nav class="categorias" aria-label="Categorías de productos">
+      <div class="envoltura fila" id="categorias"></div>
+    </nav>
+    <div class="envoltura" id="catalogo"></div>
+    <div class="envoltura"><p class="sin-resultados" id="sinResultados">No encontramos ese producto. <a class="enlace" data-wa="pregunta" href="https://wa.me/59164628210" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>: muchas veces lo conseguimos para tu pedido.</p></div>
+  </section>
+
+  <section class="pedir" id="como-pedir">
+    <div class="envoltura">
+      <div>
+        <h2>Cómo pedir</h2>
+        <ol class="pasos">
+          <li><div><h3>Elige tus productos</h3><p>Agrega lo que necesitas y cuántos kilos. Si quieres un corte especial, escríbelo en las indicaciones.</p></div></li>
+          <li><div><h3>Envía el pedido por WhatsApp</h3><p>El mensaje se arma solo. Te respondemos con el precio del día y la hora de entrega.</p></div></li>
+          <li><div><h3>Recíbelo o recógelo</h3><p>Te lo llevamos a domicilio o lo recoges. Pagas con QR, transferencia o efectivo.</p></div></li>
+        </ol>
+      </div>
+      <div id="donde">
+        <h2>Dónde estamos</h2>
+        <div class="lugares">
+          <article class="lugar">
+            <h3>Nuestra Planta</h3>
+            <p>Donde limpiamos, envasamos y preparamos los productos de la casa. De aquí salen los pedidos.</p>
+            <a class="enlace" data-wa="ubicacion-planta" href="https://wa.me/59164628210" target="_blank" rel="noopener">Pedir la ubicación por WhatsApp</a>
+          </article>
+          <article class="lugar">
+            <h3>El Frial</h3>
+            <p>Nuestro punto de venta, con productos listos para llevar.</p>
+            <a class="enlace" data-wa="ubicacion-frial" href="https://wa.me/59164628210" target="_blank" rel="noopener">Pedir la ubicación por WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="cierre">
+  <div class="envoltura">
+    <p class="pregunta">¿Ya sabes qué vas a cocinar esta semana?</p>
+    <a class="btn" href="#productos">Armar mi pedido</a>
+    <div class="pie">
+      <img src="img/logo.png" alt="Rancho Los Toros" width="170" height="78">
+      <div class="redes">
+        <a class="enlace" data-wa="hola" href="https://wa.me/59164628210" target="_blank" rel="noopener">WhatsApp 646 28210</a>
+        <a class="enlace" href="https://www.facebook.com/share/1A1Gckot6d/" target="_blank" rel="noopener">Facebook</a>
+        <a class="enlace" href="https://www.instagram.com/rancho.lostoros" target="_blank" rel="noopener">Instagram</a>
+        <a class="enlace" href="https://www.tiktok.com/@rancholostoroscbba" target="_blank" rel="noopener">TikTok</a>
+      </div>
+      <small>© <span id="anio">2026</span> Rancho Los Toros · Cochabamba, Bolivia</small>
+    </div>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-live="polite">
+  <div class="envoltura">
+    <div class="resumen"><b id="barraTotal">Tu pedido</b><span id="barraDetalle"></span></div>
+    <button class="btn" type="button" id="verPedido">Ver y enviar</button>
+  </div>
+</div>
+
+<div class="velo" id="velo"></div>
+<section class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hojaTitulo" hidden>
+  <div class="asa"></div>
+  <div class="titulo"><h2 id="hojaTitulo">Tu pedido</h2><button class="cerrar" type="button" id="cerrarHoja" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <ul class="lista" id="hojaLista"></ul>
+  <form id="formPedido" class="campos" novalidate>
+    <div class="campo"><label for="fNombre">Tu nombre</label><input id="fNombre" name="nombre" autocomplete="name" placeholder="Ej.: María Rojas"></div>
+    <fieldset class="campo">
+      <legend>¿Cómo lo recibes?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="entrega" value="Delivery a domicilio" checked><span>Delivery a domicilio</span></label>
+        <label><input type="radio" name="entrega" value="Recojo en la Planta"><span>Recojo en la Planta</span></label>
+        <label><input type="radio" name="entrega" value="Recojo en el Frial"><span>Recojo en el Frial</span></label>
+      </div>
+    </fieldset>
+    <div class="campo" id="campoDir"><label for="fDir">Dirección o zona</label><input id="fDir" name="direccion" autocomplete="street-address" placeholder="Ej.: Av. América y Pando, casa verde"></div>
+    <fieldset class="campo">
+      <legend>¿Para cuándo?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="cuando" value="Hoy" checked><span>Hoy</span></label>
+        <label><input type="radio" name="cuando" value="Mañana"><span>Mañana</span></label>
+        <label><input type="radio" name="cuando" value="Otro día"><span>Otro día</span></label>
+      </div>
+    </fieldset>
+    <div class="campo"><label for="fNota">Indicaciones (opcional)</label><textarea id="fNota" name="nota" placeholder="Ej.: la picaña en bifes de 2 cm, el pedido para el sábado a las 11"></textarea></div>
+  </form>
+  <p class="nota-precio">El precio cambia según el mercado: te lo confirmamos por WhatsApp antes de preparar tu pedido.</p>
+  <button class="btn enviar" type="button" id="enviar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 9.5c.4 2.4 2.2 4.4 4.6 5"/></svg>
+    Enviar pedido por WhatsApp
+  </button>
+</section>
+
+<script type="module" src="assets/moments/moments.js"></script>
+<script>
+(() => {
+  const WA = '59164628210';
+  // Para cambiar productos: edita esta lista (sale de la hoja CATALOGO). "u" = se vende por unidad.
+  const CATEGORIAS = [
+    { id: 'res', nombre: 'Res', texto: 'Cortes limpios y envasados al vacío, para parrilla, horno u olla.',
+      productos: ['Asado cuadrado', 'Bife chorizo', 'Blanda de primera', 'Blanda de segunda', 'Bola de lomo', 'Brisket', 'Chuletas', 'Costilla de primera',
+        'Costilla de segunda', 'Cuadril', 'Entraña', 'Filete de lomo', 'Filete de lomo S.C.', 'Jiba', 'Kawi', 'Ojo de bife', 'Osobuco', 'Peceto', 'Picaña',
+        'Pique macho de primera', 'Pollerita', 'Pulpa', 'Punta de cuadril', 'Punta de S', 'Tortuguita'] },
+    { id: 'cerdo', nombre: 'Cerdo', texto: '',
+      productos: ['Bondiola', 'Chuletas de cerdo', 'Costilla de cerdo', 'Matambre de cerdo', 'Panceta', 'Papada', 'Pierna de cerdo'] },
+    { id: 'cordero', nombre: 'Cordero', texto: '',
+      productos: [{ n: 'Cordero entero', d: 'De menos de 15 kg', u: 1 }] },
+    { id: 'casa', nombre: 'De nuestra planta', texto: 'Preparados por nosotros en la planta.',
+      productos: ['Chorizo argentino', 'Chorizo brasileño', 'Chorizo chuquisaqueño', 'Chorizo español', 'Hamburguesa ahumada', 'Hamburguesa clásica',
+        'Hamburguesa jugosa', 'Silpancho', 'Carne molida premium', 'Carne molida comercial', 'Keperi o laping marinado', 'Carne para piqué'] },
+    { id: 'otros', nombre: 'Menudencias y huesos', texto: '',
+      productos: ['Corazón', 'Hígado', 'Hueso blanco', 'Hueso rojo o canastita', 'Tuétano', 'Grasa para sopa', 'Warkuna'] }
+  ];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const prods = [];
+  CATEGORIAS.forEach(c => c.productos.forEach(p => { const o = typeof p === 'string' ? { n: p } : p; o.cat = c.id; o.id = norm(o.n).replace(/[^a-z0-9]+/g, '-'); prods.push(o); }));
+  const porId = Object.fromEntries(prods.map(p => [p.id, p]));
+
+  // pedido guardado en este celular
+  let pedido = {};
+  try { pedido = JSON.parse(localStorage.getItem('rlt-pedido') || '{}') || {}; } catch (e) {}
+  Object.keys(pedido).forEach(k => { if (!porId[k] || !(pedido[k] > 0)) delete pedido[k]; });
+  const guardar = () => { try { localStorage.setItem('rlt-pedido', JSON.stringify(pedido)); } catch (e) {} };
+  const paso = p => p.u ? 1 : 0.5;
+  const cantTxt = (p, q) => p.u ? (q === 1 ? '1 unidad' : q + ' unidades') : String(q).replace('.', ',') + ' kg';
+
+  const controles = p => {
+    const q = pedido[p.id];
+    if (!q) return `<button class="agregar" type="button" data-mas="${p.id}" aria-label="Agregar ${esc(p.n)}">+ Agregar</button>`;
+    return `<span class="cantidad" role="group" aria-label="Cantidad de ${esc(p.n)}"><button type="button" data-menos="${p.id}" aria-label="Menos">−</button><output>${cantTxt(p, q)}</output><button type="button" data-mas="${p.id}" aria-label="Más">+</button></span>`;
+  };
+  const fila = p => `<li data-id="${p.id}"><span class="nombre">${esc(p.n)}${p.d ? `<small>${esc(p.d)}</small>` : ''}</span><span class="puntos" aria-hidden="true"></span><span class="ctl">${controles(p)}</span></li>`;
+
+  $('categorias').innerHTML = CATEGORIAS.map((c, i) => `<a href="#cat-${c.id}" data-cat="${c.id}"${i === 0 ? ' aria-current="true"' : ''}>${esc(c.nombre)}</a>`).join('');
+  $('catalogo').innerHTML = CATEGORIAS.map(c => `<section class="grupo" id="cat-${c.id}" aria-labelledby="t-${c.id}">
+      <header><h3 id="t-${c.id}">${esc(c.nombre)}</h3><span>${c.productos.length}</span></header>${c.texto ? `<p>${esc(c.texto)}</p>` : ''}
+      <ul class="lista">${prods.filter(p => p.cat === c.id).map(fila).join('')}</ul></section>`).join('');
+
+  const repintarFila = id => document.querySelectorAll(`li[data-id="${id}"] .ctl`).forEach(el => { el.innerHTML = controles(porId[id]); });
+  const cambiar = (id, d) => {
+    const p = porId[id]; if (!p) return;
+    const nuevo = Math.round(((pedido[id] || 0) + d * paso(p)) * 10) / 10;
+    if (!pedido[id] && d > 0) pedido[id] = p.u ? 1 : 1;   // primer toque: 1 kg o 1 unidad
+    else if (nuevo <= 0) delete pedido[id];
+    else pedido[id] = Math.min(nuevo, 99);
+    guardar(); repintarFila(id); pintarBarra(); if (!$('hoja').hidden) pintarHoja();
+  };
+  document.addEventListener('click', e => {
+    const mas = e.target.closest('[data-mas]'), menos = e.target.closest('[data-menos]'), quitar = e.target.closest('[data-quitar]');
+    if (mas) { cambiar(mas.dataset.mas, 1); const b = document.querySelector(`li[data-id="${mas.dataset.mas}"] [data-mas]`); if (b && !mas.isConnected) b.focus(); }
+    else if (menos) { const id = menos.dataset.menos; cambiar(id, -1); const li = document.querySelector(`#catalogo li[data-id="${id}"]`), b = li && (li.querySelector('[data-menos]') || li.querySelector('[data-mas]')); if (b && !menos.isConnected && $('hoja').hidden) b.focus(); }
+    else if (quitar) { delete pedido[quitar.dataset.quitar]; guardar(); repintarFila(quitar.dataset.quitar); pintarBarra(); pintarHoja(); }
+  });
+
+  // buscador
+  $('buscar').addEventListener('input', e => {
+    const q = norm(e.target.value.trim()); let hay = 0;
+    document.querySelectorAll('#catalogo li').forEach(li => { const ok = !q || norm(porId[li.dataset.id].n).includes(q); li.hidden = !ok; if (ok) hay++; });
+    document.querySelectorAll('.grupo').forEach(g => { g.hidden = !g.querySelector('li:not([hidden])'); });
+    $('sinResultados').style.display = hay ? 'none' : 'block';
+  });
+
+  // categoría activa al desplazarse
+  const chips = [...document.querySelectorAll('#categorias a')];
+  const obs = new IntersectionObserver(ents => ents.forEach(en => {
+    if (!en.isIntersecting) return;
+    const id = en.target.id.replace('cat-', '');
+    chips.forEach(a => a.setAttribute('aria-current', String(a.dataset.cat === id)));
+    const act = chips.find(a => a.dataset.cat === id); if (act) act.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+  }), { rootMargin: '-140px 0px -60% 0px' });
+  document.querySelectorAll('.grupo').forEach(g => obs.observe(g));
+
+  // barra inferior
+  const items = () => Object.keys(pedido).map(id => ({ p: porId[id], q: pedido[id] })).filter(x => x.p);
+  function pintarBarra() {
+    const l = items(); $('barra').classList.toggle('visible', l.length > 0);
+    $('barraTotal').textContent = l.length === 1 ? 'Tu pedido: 1 producto' : `Tu pedido: ${l.length} productos`;
+    $('barraDetalle').textContent = l.map(x => x.p.n).join(', ');
+  }
+  function pintarHoja() {
+    const l = items();
+    $('hojaLista').innerHTML = l.length ? l.map(x => `<li data-id="${x.p.id}"><span class="nombre">${esc(x.p.n)}<small><button class="quitar" type="button" data-quitar="${x.p.id}">Quitar</button></small></span><span class="puntos" aria-hidden="true"></span><span class="ctl">${controles(x.p)}</span></li>`).join('')
+      : '<li class="vacio">Tu pedido está vacío. Agrega productos de la lista.</li>';
+    $('enviar').disabled = !l.length;
+  }
+  let ultimoFoco = null;
+  function abrirHoja() {
+    ultimoFoco = document.activeElement; pintarHoja();
+    const h = $('hoja'); h.hidden = false; requestAnimationFrame(() => { h.classList.add('abierta'); $('velo').classList.add('abierto'); });
+    document.body.style.overflow = 'hidden'; setTimeout(() => $('cerrarHoja').focus(), 50);
+  }
+  function cerrarHoja() {
+    const h = $('hoja'); h.classList.remove('abierta'); $('velo').classList.remove('abierto'); document.body.style.overflow = '';
+    setTimeout(() => { h.hidden = true; }, 280); if (ultimoFoco) ultimoFoco.focus();
+  }
+  $('verPedido').addEventListener('click', abrirHoja);
+  $('cerrarHoja').addEventListener('click', cerrarHoja);
+  $('velo').addEventListener('click', cerrarHoja);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('hoja').hidden) cerrarHoja(); });
+
+  // formulario: recuerda nombre y dirección en este celular
+  const f = $('formPedido');
+  try { const d = JSON.parse(localStorage.getItem('rlt-datos') || '{}'); if (d.nombre) f.nombre.value = d.nombre; if (d.direccion) f.direccion.value = d.direccion; } catch (e) {}
+  const mostrarDir = () => { $('campoDir').hidden = f.entrega.value !== 'Delivery a domicilio'; };
+  f.addEventListener('change', mostrarDir); mostrarDir();
+
+  function mensaje() {
+    const l = items(), ent = f.entrega.value, n = f.nombre.value.trim(), dir = f.direccion.value.trim(), nota = f.nota.value.trim();
+    let m = 'Hola Rancho Los Toros, quiero hacer este pedido:\n\n' + l.map(x => `• ${x.p.n}: ${cantTxt(x.p, x.q)}`).join('\n') + '\n';
+    m += `\nEntrega: ${ent}` + (ent === 'Delivery a domicilio' && dir ? `\nDirección: ${dir}` : '') + `\nPara: ${f.cuando.value}`;
+    if (nota) m += `\nIndicaciones: ${nota}`;
+    if (n) m += `\nA nombre de: ${n}`;
+    if (ent === 'Delivery a domicilio') m += '\n\n(Te mando mi ubicación por aquí.)';
+    return m;
+  }
+  $('enviar').addEventListener('click', () => {
+    if (!items().length) return;
+    try { localStorage.setItem('rlt-datos', JSON.stringify({ nombre: f.nombre.value.trim(), direccion: f.direccion.value.trim() })); } catch (e) {}
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(mensaje())}`, '_blank', 'noopener');
+  });
+  window.__mensajePedido = mensaje;
+
+  // enlaces de WhatsApp con mensaje listo
+  const textos = {
+    hola: 'Hola Rancho Los Toros, quiero hacer un pedido.',
+    pregunta: 'Hola Rancho Los Toros, ¿tienen este producto?: ',
+    'ubicacion-planta': 'Hola Rancho Los Toros, ¿me pasan la ubicación de la Planta?',
+    'ubicacion-frial': 'Hola Rancho Los Toros, ¿me pasan la ubicación del Frial?'
+  };
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = `https://wa.me/${WA}?text=${encodeURIComponent(textos[a.dataset.wa] || textos.hola)}`; });
+  $('buscar').addEventListener('change', () => { const a = document.querySelector('#sinResultados a'); if (a) a.href = `https://wa.me/${WA}?text=${encodeURIComponent(textos.pregunta + $('buscar').value.trim())}`; });
+
+  // cabecera con borde al bajar
+  const cab = $('cabecera');
+  addEventListener('scroll', () => cab.classList.toggle('con-borde', scrollY > 8), { passive: true });
+  $('anio').textContent = new Date().getFullYear();
+  pintarBarra();
+})();
+</script>
+</body>
+</html>
